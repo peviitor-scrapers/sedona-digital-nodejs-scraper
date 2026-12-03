@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, CAL. DOROBANŢILOR, NR.7, AP.1 |
 | Website | [https://apply.workable.com/sedona-digital](https://apply.workable.com/sedona-digital) |
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
 ## Current Job Listings (12)
 
-_Generated: 2026-12-02T01:41:23.386Z_
+_Generated: 2026-12-03T06:38:42.955Z_
 
 ### Development Team Lead
 
