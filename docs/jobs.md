@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, CAL. DOROBANŢILOR, NR.7, AP.1 |
 | Website | [https://apply.workable.com/sedona-digital](https://apply.workable.com/sedona-digital) |
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (12)
+## Current Job Listings (11)
 
-_Generated: 2026-12-03T06:38:42.955Z_
+_Generated: 2026-12-04T14:32:17.698Z_
 
 ### Development Team Lead
 
@@ -33,13 +33,6 @@ _Generated: 2026-12-03T06:38:42.955Z_
 ### Lead Data Scientist
 
 - **URL:** [https://apply.workable.com/j/FFA8D753D5](https://apply.workable.com/j/FFA8D753D5)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Lead Security Engineer
-
-- **URL:** [https://apply.workable.com/j/6CAAB6C7DD](https://apply.workable.com/j/6CAAB6C7DD)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
