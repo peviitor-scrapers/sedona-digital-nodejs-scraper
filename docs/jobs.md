@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, CAL. DOROBANŢILOR, NR.7, AP.1 |
 | Website | [https://apply.workable.com/sedona-digital](https://apply.workable.com/sedona-digital) |
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-09 |
 
-## Current Job Listings (11)
+## Current Job Listings (14)
 
-_Generated: 2026-12-07T18:48:41.191Z_
+_Generated: 2026-12-09T20:15:54.447Z_
 
 ### Development Team Lead
 
@@ -26,6 +26,13 @@ _Generated: 2026-12-07T18:48:41.191Z_
 ### Engagement Manager
 
 - **URL:** [https://apply.workable.com/j/0E3FCF373F](https://apply.workable.com/j/0E3FCF373F)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### Full Stack Developer (Rust, React & Node.js)
+
+- **URL:** [https://apply.workable.com/j/59CDC31EC7](https://apply.workable.com/j/59CDC31EC7)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
@@ -47,6 +54,13 @@ _Generated: 2026-12-07T18:48:41.191Z_
 ### MLOps Engineer
 
 - **URL:** [https://apply.workable.com/j/1F245EAD18](https://apply.workable.com/j/1F245EAD18)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### Senior Business Analyst
+
+- **URL:** [https://apply.workable.com/j/5D4A05AC13](https://apply.workable.com/j/5D4A05AC13)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
@@ -89,6 +103,13 @@ _Generated: 2026-12-07T18:48:41.191Z_
 ### Senior Microsoft 365 Engineer
 
 - **URL:** [https://apply.workable.com/j/A5417ABEF8](https://apply.workable.com/j/A5417ABEF8)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### Software Development Architect
+
+- **URL:** [https://apply.workable.com/j/8F20325964](https://apply.workable.com/j/8F20325964)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
