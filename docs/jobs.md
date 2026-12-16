@@ -12,9 +12,9 @@
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (14)
+## Current Job Listings (13)
 
-_Generated: 2026-12-16T02:03:09.207Z_
+_Generated: 2026-12-16T16:52:25.914Z_
 
 ### Engagement Manager
 
@@ -44,7 +44,7 @@ _Generated: 2026-12-16T02:03:09.207Z_
 - **Location:** România
 - **Status:** scraped
 
-### MI Analyst
+### MI Analyst (Tableau)
 
 - **URL:** [https://apply.workable.com/j/32DA8926C1](https://apply.workable.com/j/32DA8926C1)
 - **Work Mode:** remote
@@ -103,13 +103,6 @@ _Generated: 2026-12-16T02:03:09.207Z_
 ### Senior Microsoft 365 Engineer
 
 - **URL:** [https://apply.workable.com/j/A5417ABEF8](https://apply.workable.com/j/A5417ABEF8)
-- **Work Mode:** remote
-- **Location:** România
-- **Status:** scraped
-
-### Software Development Architect
-
-- **URL:** [https://apply.workable.com/j/8F20325964](https://apply.workable.com/j/8F20325964)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
