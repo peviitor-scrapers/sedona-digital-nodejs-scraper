@@ -10,11 +10,11 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, CAL. DOROBANŢILOR, NR.7, AP.1 |
 | Website | [https://apply.workable.com/sedona-digital](https://apply.workable.com/sedona-digital) |
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (13)
+## Current Job Listings (14)
 
-_Generated: 2026-12-15T01:00:25.712Z_
+_Generated: 2026-12-16T02:03:09.207Z_
 
 ### Engagement Manager
 
@@ -40,6 +40,13 @@ _Generated: 2026-12-15T01:00:25.712Z_
 ### Manual QA Engineer (Mid-Level)
 
 - **URL:** [https://apply.workable.com/j/FACE37AC40](https://apply.workable.com/j/FACE37AC40)
+- **Work Mode:** remote
+- **Location:** România
+- **Status:** scraped
+
+### MI Analyst
+
+- **URL:** [https://apply.workable.com/j/32DA8926C1](https://apply.workable.com/j/32DA8926C1)
 - **Work Mode:** remote
 - **Location:** România
 - **Status:** scraped
