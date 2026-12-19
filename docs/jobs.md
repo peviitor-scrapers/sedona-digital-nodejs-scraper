@@ -10,11 +10,11 @@
 | Location | Cluj-Napoca |
 | Website | [https://apply.workable.com/sedona-digital](https://apply.workable.com/sedona-digital) |
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (13)
 
-_Generated: 2026-12-18T12:15:03.403Z_
+_Generated: 2026-12-19T11:41:24.565Z_
 
 ### Engagement Manager
 
