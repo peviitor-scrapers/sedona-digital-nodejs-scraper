@@ -7,14 +7,14 @@
 | CIF | 30175977 |
 | Brand | Sedona Digital |
 | Status | activ |
-| Location | Cluj-Napoca |
+| Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, CAL. DOROBANŢILOR, NR.7, AP.1 |
 | Website | [https://apply.workable.com/sedona-digital](https://apply.workable.com/sedona-digital) |
 | Careers | [https://apply.workable.com/sedona-digital/](https://apply.workable.com/sedona-digital/) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (13)
 
-_Generated: 2026-12-19T11:41:24.565Z_
+_Generated: 2026-12-20T11:48:46.041Z_
 
 ### Engagement Manager
 
